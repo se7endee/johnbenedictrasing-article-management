@@ -1,26 +1,59 @@
 @extends('web._layout.main')
 
 @section('content')
-    <main class="flex-fill d-flex align-items-center justify-content-center">
-        <div class="container text-center py-5">
-            <h1 class="display-4 fw-bold mb-3 text-dark">Welcome to Your Laravel 12 Application This is Article Page</h1>
-            <p class="lead text-secondary mb-4">
-                You're running Laravel 12 with a custom structure and modern tooling.
+    <main class="align-items-center justify-content-center">
+
+        <div class="fw-bolder pt-5 text-center">
+            <p class="header-articles redaction-35-bold">
+                Explore Our Articles.
             </p>
-            <div class="d-flex justify-content-center gap-2">
-                <a href="https://laravel.com/docs/12.x" target="_blank" class="btn btn-primary btn-lg">
-                    Documentation
-                </a>
-                <a href="{{ route('web.home') }}" class="btn btn-outline-secondary btn-lg">
-                    Home Page
-                </a>
-                <a href="{{ url('/health') }}" class="btn btn-outline-secondary btn-lg">
-                    Health Check
-                </a>
+            <p class="subhead-articles redaction-35-bold">
+                Explore our articles for insights, ideas, and expert perspective on<br> design, technology, and digital
+                growth.
+            </p>
+        </div>
+
+        <div class=" mt-5 mb-3">
+            <hr class="my-2">
+            <div class="pfs-3 d-flex justify-content-between fw-bold">
+                <p>2021</p>
+                <p>2026</p>
             </div>
         </div>
-    </main>
-    <footer class="text-center text-muted py-3 mt-auto">
-        &copy; {{ date('Y') }} Laravel 12 Starter. Built with ❤️.
-    </footer>
+
+        <div class=" pt-3">
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3">
+                @for ($j = 0; $j < 10; $j++)
+                    <div class="col pt-3">
+                        <figure class="figure">
+                            <img src="https://picsum.photos/600/400" class="figure-img img-fluid rounded" alt="...">
+                            <p class="fw-bold redaction-35-bold w-75">
+                                {{ $title }}
+                            </p>
+                            <div class="d-flex justify-content-between pt-2 pfs-3">
+
+                                <p class="archivo-black-regular" style="font-size: 11px">
+                                    Nov {{ rand(01, 30) }}, {{ rand(2020, 2026) }}
+                                </p>
+                                <div class="d-flex justify-content-between" style="padding-right: 10px">
+                                    <p class="">Written By:&nbsp;</p>
+                                    <p class="fw-bolder text-decoration-underline">
+                                        Ipsum Dolor
+                                    </p>
+                                </div>
+                            </div>
+                        </figure>
+                    </div>
+                @endfor
+            </div>
+        </div>
+
+    @section('page-styles')
+        <style>
+            .pfs-3 {
+                font-size: 13px;
+            }
+        </style>
+    @endsection
+</main>
 @endsection

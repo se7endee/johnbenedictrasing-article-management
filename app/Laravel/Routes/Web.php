@@ -16,4 +16,7 @@ Route::group([
 
     Route::get('articles', ['as' => 'articles', 'uses' => 'MainController@articles']);
     Route::get('article', ['as' => 'article', 'uses' => 'MainController@article']);
+
+    Route::get('featured', ['as' => 'featured', 'uses' => 'MainController@featured']);
+    Route::get('trending', ['as' => 'trending', 'uses' => 'MainController@trending']);
 });

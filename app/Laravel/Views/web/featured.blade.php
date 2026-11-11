@@ -1,0 +1,1 @@
+@extends('web._layout.main')

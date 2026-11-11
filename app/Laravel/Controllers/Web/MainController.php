@@ -6,7 +6,15 @@ use App\Laravel\Requests\PageRequest;
 
 class MainController extends Controller
 {
-    public function __construct() {}
+    public function __construct()
+    {
+        $this->data['title'] = "Lorem ipsum dolor sit amet consectetur adipisicing elit sit eos sint eum illo tenetur.";
+        $this->data['content'] = "Lorem ipsum dolor sit amet consectetur adipisicing elit. Sit eos sint eum illo tenetur 
+                laborum praesentium sequi atque numquam placeat dolores, perspiciatis rem facere dolore 
+                sed assumenda molestiae illum aliquam.";
+    }
+
+
 
     public function index(PageRequest $request)
     {
@@ -31,10 +39,22 @@ class MainController extends Controller
         $this->data['page_title'] = "List of Articles Page";
         return view('web.articles', $this->data);
     }
-    
+
     public function article(PageRequest $request)
     {
         $this->data['page_title'] = "Lorem Ipsum | Article Page";
         return view('web.article', $this->data);
+    }
+
+    public function featured(PageRequest $request)
+    {
+        $this->data['page_title'] = "Lorem Ipsum | Article Page";
+        return view('web.featured', $this->data);
+    }
+
+    public function trending(PageRequest $request)
+    {
+        $this->data['page_title'] = "Lorem Ipsum | Article Page";
+        return view('web.trending', $this->data);
     }
 }

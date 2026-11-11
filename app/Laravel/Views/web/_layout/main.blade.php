@@ -4,14 +4,19 @@
 <head>
     @include('web._components.metas')
     @include('web._components.styles')
+    @include('web._components.fonts')
+    @yield('page-styles')
 </head>
 
-@include('web._components.topbar')
-<body class="bg-light min-vh-100 d-flex flex-column">
+
+<body class="container min-vh-100 d-flex flex-column">
+    @include('web._components.topbar')
 
     @yield('content')
 
     @include('web._components.scripts')
+    @yield('page-scripts')
+    @include('web._components.footer')
 </body>
 
 </html>
