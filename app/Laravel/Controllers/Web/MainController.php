@@ -24,13 +24,13 @@ class MainController extends Controller
 
     public function about(PageRequest $request)
     {
-        $this->data['page_title'] = "About Page";
+        $this->data['page_title'] = "About Us Page";
         return view('web.about', $this->data);
     }
 
     public function contact(PageRequest $request)
     {
-        $this->data['page_title'] = "Contact Page";
+        $this->data['page_title'] = "Contact Us Page";
         return view('web.contact', $this->data);
     }
 
@@ -48,13 +48,13 @@ class MainController extends Controller
 
     public function featured(PageRequest $request)
     {
-        $this->data['page_title'] = "Lorem Ipsum | Article Page";
+        $this->data['page_title'] = "Featured Articles";
         return view('web.featured', $this->data);
     }
 
     public function trending(PageRequest $request)
     {
-        $this->data['page_title'] = "Lorem Ipsum | Article Page";
+        $this->data['page_title'] = "Trending Articles";
         return view('web.trending', $this->data);
     }
 }

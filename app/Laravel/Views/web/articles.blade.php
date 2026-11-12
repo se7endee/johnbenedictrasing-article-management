@@ -3,31 +3,28 @@
 @section('content')
     <main class="align-items-center justify-content-center">
 
-        <div class="fw-bolder pt-5 text-center">
+        <div class="fw-bolder text-center">
             <p class="header-articles redaction-35-bold">
                 Explore Our Articles.
             </p>
             <p class="subhead-articles redaction-35-bold">
-                Explore our articles for insights, ideas, and expert perspective on<br> design, technology, and digital
-                growth.
+                Lorem ipsum dolor sit amet consectetur, adipisicing elit. Minima,<br> distinctio fugit doloribus tempore est
+                quisquam.
             </p>
         </div>
 
         <div class=" mt-5 mb-3">
             <hr class="my-2">
-            <div class="pfs-3 d-flex justify-content-between fw-bold">
-                <p>2021</p>
-                <p>2026</p>
-            </div>
         </div>
 
         <div class=" pt-3">
             <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3">
-                @for ($j = 0; $j < 10; $j++)
+                @for ($j = 0; $j < 9; $j++)
                     <div class="col pt-3">
                         <figure class="figure">
-                            <img src="https://picsum.photos/600/400" class="figure-img img-fluid rounded" alt="...">
-                            <a class="fw-bold redaction-35-bold text-dark hover-link" href="/article"
+                            <img src="{{ asset('assets/images/article-' . rand(6, 10) . '.jpg') }}"
+                                class="figure-img img-fluid rounded" alt="...">
+                            <a class="redaction-35-bold text-dark hover-link" href="{{ route('web.article') }}"
                                 style="display: inline-block; width: 75%">
                                 {{ $title }}
                             </a>
@@ -53,14 +50,6 @@
         <style>
             .pfs-3 {
                 font-size: 13px;
-            }
-
-            .hover-link {
-                text-decoration: none;
-            }
-
-            .hover-link:hover {
-                text-decoration: underline;
             }
         </style>
     @endsection

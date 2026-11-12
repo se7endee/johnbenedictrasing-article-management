@@ -10,6 +10,15 @@
       body {
           background-color: #f5efe6
       }
+      
+
+      .hover-link {
+          text-decoration: none;
+      }
+
+      .hover-link:hover {
+          text-decoration: underline;
+      }
 
       @media (max-width: 1440px) {
           .header-articles {

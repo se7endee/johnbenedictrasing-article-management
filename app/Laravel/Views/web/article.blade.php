@@ -3,55 +3,45 @@
 @section('content')
     <main class="align-items-center justify-content-center">
 
-        <div class="fw-bolder pt-5 text-center">
-            <p class="header-articles redaction-35-bold">
-                Explore Our Articles.
-            </p>
-            <p class="subhead-articles redaction-35-bold">
-                Explore our articles for insights, ideas, and expert perspective on<br> design, technology, and digital
-                growth.
-            </p>
-        </div>
-
-        <div class=" mt-5 mb-3">
-            <hr class="my-2">
-            <div class="pfs-3 d-flex justify-content-between fw-bold">
-                <p>2021</p>
-                <p>2026</p>
-            </div>
-        </div>
-
-        <div class=" pt-3">
-            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3">
-                @for ($j = 0; $j < 10; $j++)
-                    <div class="col pt-3">
-                        <figure class="figure">
-                            <img src="https://picsum.photos/600/400" class="figure-img img-fluid rounded" alt="...">
-                            <p class="fw-bold redaction-35-bold w-75">
-                                {{ $title }}
+        <div class="">
+            <hr class="pt-5 mb-4 mt-0" style="background-color: black">
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-5">
+                <div class="col-9">
+                    <figure class="figure">
+                        <img src="{{ asset('assets/images/article-' . rand(1, 5) . '.jpg') }}"
+                            class="figure-img img-fluid rounded" alt="...">
+                        <p class="fw-bold redaction-35-bold" style="font-size: 29px">
+                            {{ $title }}
+                        </p>
+                    </figure>
+                    <div class="d-flex gap-2">
+                        <div class="">
+                            <img src="{{ asset('assets/images/einstein.jpg') }}" class="rounded-circle" width="40"
+                                height="40">
+                        </div>
+                        <div class="">
+                            <p class="fw-bolder" style="font-size: 15px">
+                                Ipsum Dolor
                             </p>
-                            <div class="d-flex justify-content-between pt-2 pfs-3">
-
-                                <p class="archivo-black-regular" style="font-size: 11px">
-                                    Nov {{ rand(01, 30) }}, {{ rand(2020, 2026) }}
-                                </p>
-                                <div class="d-flex justify-content-between" style="padding-right: 10px">
-                                    <p class="">Written By:&nbsp;</p>
-                                    <p class="fw-bolder text-decoration-underline">
-                                        Ipsum Dolor
-                                    </p>
-                                </div>
-                            </div>
-                        </figure>
+                            <p class="fw-light" style="font-size: 13px">
+                                November {{ rand(01, 30) }}, {{ rand(2020, 2026) }}
+                            </p>
+                        </div>
                     </div>
-                @endfor
+                    <div class="pt-3 fs-4">
+                        {{ $content }}<br><br>{{ $content }}<br><br>{{ $content }}<br><br>{{ $content }}<br><br>{{ $content }}
+                    </div>
+                </div>
+
+
+                @include('web._components.sidebar')
             </div>
         </div>
 
     @section('page-styles')
         <style>
             .pfs-3 {
-                font-size: 13px;
+                font-size: 10px;
             }
         </style>
     @endsection
