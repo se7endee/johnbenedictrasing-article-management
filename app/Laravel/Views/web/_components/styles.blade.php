@@ -10,7 +10,6 @@
       body {
           background-color: #f5efe6
       }
-      
 
       .hover-link {
           text-decoration: none;
@@ -18,45 +17,50 @@
 
       .hover-link:hover {
           text-decoration: underline;
+          background-color: yellow
       }
 
-      @media (max-width: 1440px) {
+      .articles-subtext {
+          font-size: 13px;
+      }
+
+      .author-padding {
+          padding-right: 10px
+      }
+
+      .gap-200 {
+        gap: 200px
+      }
+
+      @media (min-width: 992px) {
           .header-articles {
-              font-size: 75px
+              font-size: 75px;
+              line-height: 1.1;
           }
 
           .subhead-articles {
-              font-size: 19px
-          }
-      }
-
-      @media (min-width: 1440px) {
-          .header-articles {
-              font-size: 75px
-          }
-
-          .subhead-articles {
-              font-size: 19px
+              font-size: 19px;
           }
       }
 
       @media (max-width: 991px) {
           .header-articles {
-              font-size: 60px
+              font-size: 45px;
+              line-height: 1.2;
           }
 
           .subhead-articles {
-              font-size: 15px
+              font-size: 15px;
           }
       }
 
-      @media (max-width: 690px) {
+      @media (max-width: 575px) {
           .header-articles {
-              font-size: 30px
+              font-size: 32px;
           }
 
           .subhead-articles {
-              font-size: 9px
+              font-size: 13px;
           }
       }
   </style>

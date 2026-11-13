@@ -1,74 +1,67 @@
 @extends('web._layout.main')
 
 @section('content')
-    <main class="align-items-center justify-content-center d-grid" style="gap: 200px; margin-top: 150px">
+    <main class="align-items-center justify-content-center d-grid mx-5" style="margin-top: 50px">
 
-        <div class=" row row-cols-3 align-items-center justify-content-center">
-            <div class="fw-bolder col-7">
-                <p class="header-articles anton-regular">
-                    Lorem Ipsum
+        <div class="row align-items-center justify-content-between g-4">
+            <div class="d-grid gap-3">
+                <p class="header-articles redaction-35-bold text-center">
+                    Contact Us.
                 </p>
-                <p class="subhead-articles fjalla-one-regular w-75">
-                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Corrupti dolor sint veritatis, quibusdam ea
-                    optio
-                    sequi iure eos. Rem, ex nesciunt laboriosam cumque possimus hic error iure quasi labore assumenda.
-                </p>
-            </div>
-
-            <div class="fw-bolder col-5">
-                <img src="{{ asset('assets/images/article-' . rand(1, 5) . '.jpg') }}" class="figure-img img-fluid rounded"
-                    alt="...">
+                <div class="bg-dark text-white p-4 p-lg-5  rounded subhead-articles">
+                    <form class="row g-3">
+                        <div class="col-md-6">
+                            <label for="inputEmail4" class="form-label">Email</label>
+                            <input type="email" class="form-control" id="inputEmail4">
+                        </div>
+                        <div class="col-md-6">
+                            <label for="loremIpsum" class="form-label">Lorem Ipsum</label>
+                            <input type="text" class="form-control" id="loremIpsum">
+                        </div>
+                        <div class="col-12">
+                            <label for="inputAddress" class="form-label">Address</label>
+                            <input type="text" class="form-control" id="inputAddress" placeholder="1234 Main St">
+                        </div>
+                        <div class="col-md-6">
+                            <label for="inputCity" class="form-label">City</label>
+                            <input type="text" class="form-control" id="inputCity">
+                        </div>
+                        <div class="col-md-6">
+                            <label for="inputState" class="form-label">State</label>
+                            <select id="inputState" class="form-select">
+                                <option selected>Choose...</option>
+                                <option>...</option>
+                            </select>
+                        </div>
+                        <div class="col-12">
+                            <label for="loremIpsum" class="form-label">Lorem Ipsum</label>
+                            <input type="text" class="form-control" id="loremIpsum" placeholder="Lorem Ipsum">
+                        </div>
+                        <div class="col-md-6">
+                            <label for="loremIpsum" class="form-label">Lorem Ipsum</label>
+                            <input type="text" class="form-control" id="loremIpsum">
+                        </div>
+                        <div class="col-md-6">
+                            <label for="loremIpsum" class="form-label">Lorem Ipsum</label>
+                            <select id="loremIpsum" class="form-select">
+                                <option selected>Choose...</option>
+                                <option>...</option>
+                            </select>
+                        </div>
+                        <div class="col-12">
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="loremIpsum">
+                                <label class="form-check-label" for="loremIpsum">
+                                    Lorem Ipsum
+                                </label>
+                            </div>
+                        </div>
+                        <div class="col-12">
+                            <button type="loremIpsum" class="btn btn-primary">Lorem Ipsum</button>
+                        </div>
+                    </form>
+                </div>
             </div>
         </div>
-
-        <div class=" row row-cols-3 align-items-center justify-content-center">
-            <div class="fw-bolder col-6">
-                <img src="{{ asset('assets/images/article-' . rand(1, 5) . '.jpg') }}" class="figure-img img-fluid rounded"
-                    alt="...">
-            </div>
-            <div class="fw-bolder col-4">
-                <p class="header-articles anton-regular">
-                    Lorem Ipsum
-                </p>
-                <p class="subhead-articles fjalla-one-regular">
-                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Corrupti dolor sint veritatis, quibusdam ea
-                    optio
-                    sequi iure eos. Rem, ex nesciunt laboriosam cumque possimus hic error iure quasi labore assumenda.
-                </p>
-            </div>
-        </div>
-
-        <div class="align-items-center justify-content-center">
-            <p class="subhead-articles fjalla-one-regular">
-                {{ $content }}{{ $content }}{{ $content }}<br><br>{{ $content }}{{ $content }}{{ $content }}<br><br>{{ $content }}{{ $content }}{{ $content }}
-            </p>
-        </div>
-
-        <div class=" row row-cols-3 align-items-center justify-content-center">
-            <img src="{{ asset('assets/images/article-' . rand(1, 5) . '.jpg') }}" class="figure-img img-fluid rounded"
-                alt="...">
-            <img src="{{ asset('assets/images/article-' . rand(1, 5) . '.jpg') }}" class="figure-img img-fluid rounded"
-                alt="...">
-            <img src="{{ asset('assets/images/article-' . rand(1, 5) . '.jpg') }}" class="figure-img img-fluid rounded"
-                alt="...">
-            <img src="{{ asset('assets/images/article-' . rand(1, 5) . '.jpg') }}" class="figure-img img-fluid rounded"
-                alt="...">
-            <img src="{{ asset('assets/images/article-' . rand(1, 5) . '.jpg') }}" class="figure-img img-fluid rounded"
-                alt="...">
-            <img src="{{ asset('assets/images/article-' . rand(1, 5) . '.jpg') }}" class="figure-img img-fluid rounded"
-                alt="...">
-        </div>
-
-
-
-
-
-    @section('page-styles')
-        <style>
-            .pfs-3 {
-                font-size: 13px;
-            }
-        </style>
-    @endsection
-</main>
+    </main>
 @endsection

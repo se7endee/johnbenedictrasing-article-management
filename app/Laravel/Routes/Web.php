@@ -9,7 +9,6 @@ Route::group([
     'namespace' => $namespace,
     'middleware' => ["web"]
 ], function () {
-    // Route::get('/','MainController@index')->name('home');;
     Route::get('/', ['as' => 'home', 'uses' => 'MainController@index']);
     Route::get('about', ['as' => 'about', 'uses' => 'MainController@about']);
     Route::get('contact', ['as' => 'contact', 'uses' => 'MainController@contact']);

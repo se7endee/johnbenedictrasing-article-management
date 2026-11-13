@@ -8,7 +8,6 @@
     @yield('page-styles')
 </head>
 
-
 <body class="container min-vh-100 d-flex flex-column gap-4">
     @include('web._components.topbar')
 
