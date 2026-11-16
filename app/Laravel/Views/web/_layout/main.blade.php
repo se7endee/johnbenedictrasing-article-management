@@ -4,7 +4,6 @@
 <head>
     @include('web._components.metas')
     @include('web._components.styles')
-    @include('web._components.fonts')
     @yield('page-styles')
 </head>
 
