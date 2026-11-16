@@ -22,3 +22,9 @@
 - Learned: how to use and utilize constructor on controller
 - Built: article management project with the proper file and code structure, naming convention base on the requirement of the task
 - Tomorrow: learn how does authentication works base on laravel-web boilerplate
+
+## Day 6
+- Learned: how basic laravel authentication works
+- Built: simple Log in and Register Page (fronte-end only) for Backoffice Portal task
+- Blocked: cant decide on how or what design should be use for dashboard
+- Tomorrow: back-end of simple auth, dashboard page
