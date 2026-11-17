@@ -28,3 +28,10 @@
 - Built: simple Log in and Register Page (fronte-end only) for Backoffice Portal task
 - Blocked: cant decide on how or what design should be use for dashboard
 - Tomorrow: back-end of simple auth, dashboard page
+
+## Day 7
+- Learned: company's approach for auth and middleware
+- Built: back-end of the log in and register auth using DIGIPEP approach
+- Blocked: has an error in public function authenticate() from laravel/controllers/portal
+- Tomorrow: fix error for public function authenticate()
+- Tomorrow: company's approach for Validation and Requests
