@@ -8,7 +8,7 @@ class DashboardController extends Controller
 {
     public function __construct() {}
 
-    public function index(PageRequest $request)
+    public function __invoke(PageRequest $request)
     {
         $this->data['page_title'] = "Dashboard Page";
         return view('portal.dashboard', $this->data);

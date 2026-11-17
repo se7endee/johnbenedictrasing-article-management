@@ -1,6 +1,9 @@
 @extends('portal._layout.main')
 
-@section('content')
+@extends('portal._components.sidebar') 
+{{-- @extends('portal._components.sidebar2')  --}}
+
+{{-- @section('content')
     <aside class="sidebar" id="sidebar">
         <a href="#" class="brand"><i class="bi bi-layers-fill"></i> NovaCMS</a>
 
@@ -618,4 +621,4 @@
             setTimeout(() => note.classList.add('d-none'), 2500);
         });
     </script>
-@endsection
+@endsection --}}
