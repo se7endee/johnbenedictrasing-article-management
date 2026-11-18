@@ -23,8 +23,7 @@ class AuthenticationController extends Controller
 
         if (!auth('admin')->attempt($credentials)) {
 
-        dd('g');
-            session()->flash('notification-status', 'failed');
+            session()->flash('notification-status', 'danger');
             session()->flash('notification-msg', 'Invalid credentials. Please try again.');
             return redirect()->back();
         } else {
@@ -57,11 +56,19 @@ class AuthenticationController extends Controller
             session()->flash('notification-msg', 'Successfully registered. Please login to continue.');
             return redirect()->route('portal.auth.login');
         } catch (\Exception $e) {
-            // dd($e);
+            dd($e);
             DB::rollback();
             session()->flash('notification-status', 'danger');
             session()->flash('notification-msg', 'Server error. Please try again later.');
             return redirect()->back();
         }
+    }
+
+    public function logout(PageRequest $request)
+    {
+        auth('admin')->logout();
+        session()->flash('notification-status', 'success');
+        session()->flash('notification-msg', 'Log out successfully. Session closed.');
+        return redirect()->route('portal.auth.login');
     }
 }

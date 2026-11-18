@@ -49,6 +49,11 @@
              gap: 200px
          }
 
+         .terms-fs {
+             font-size: 13px;
+             margin-bottom: 2px
+         }
+
          @media (min-width: 992px) {
              .header-articles {
                  font-size: 75px;
@@ -202,21 +207,85 @@
                                      <label for="floatingPassword">Password</label>
                                  </div>
 
-                                 <div class="row align-items-center pt-3">
+                                 <div class="form-check mb-3"><input class="form-check-input" required
+                                         type="checkbox"><label class="form-check-label small">I have read
+                                         and agree to the <button type="button" class="btn btn-link p-0 terms-fs"
+                                             data-bs-toggle="modal" data-bs-target="#termsAndCondition">Terms
+                                             and
+                                             Condiotion.</button></label>
+                                 </div>
+
+                                 <div class="row align-items-center">
                                      <div class="col-12">
                                          <button class="btn btn-primary w-100 submit-btn" type="submit">Register
                                              Account</button>
                                      </div>
                                  </div>
+
                              </form>
                          </div>
                      </div>
                      <p class="small text-center mb-0 pt-4 redaction-35-regular">Already have an account? <a
                              href="{{ route('portal.auth.login') }}">Log in here.</a></p>
                  </div>
+
              </div>
 
          </div>
+
+         <div class="modal fade" id="termsAndCondition" tabindex="-1" aria-labelledby="exampleModalLabel"
+             aria-hidden="true">
+             <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+                 <div class="modal-content">
+                     <div class="modal-header">
+                         <h5 class="modal-title" id="exampleModalLabel">Terms and Condition</h5>
+                         <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                     </div>
+                     <div class="modal-body">
+                         <div class="pb-4">
+                             Lorem ipsum, dolor sit amet consectetur adipisicing elit. Eius consectetur quibusdam
+                             ipsa
+                             numquam quia mollitia saepe odio deleniti, laudantium atque aut accusamus rerum veniam
+                             non amet
+                             reprehenderit quisquam, deserunt velit.
+                             <br><br>
+                             Lorem ipsum, dolor sit amet consectetur adipisicing elit. Eius consectetur quibusdam
+                             ipsa
+                             numquam quia mollitia saepe odio deleniti, laudantium atque aut accusamus rerum veniam
+                             non amet
+                             reprehenderit quisquam, deserunt velit.
+                             <br><br>
+                             Lorem ipsum, dolor sit amet consectetur adipisicing elit. Eius consectetur quibusdam
+                             ipsa
+                             numquam quia mollitia saepe odio deleniti, laudantium atque aut accusamus rerum veniam
+                             non amet
+                             reprehenderit quisquam, deserunt velit.
+                             <br><br>
+                             Lorem ipsum, dolor sit amet consectetur adipisicing elit. Eius consectetur quibusdam
+                             ipsa
+                             numquam quia mollitia saepe odio deleniti, laudantium atque aut accusamus rerum veniam
+                             non amet
+                             reprehenderit quisquam, deserunt velit.
+                             <br><br>
+                             Lorem ipsum, dolor sit amet consectetur adipisicing elit. Eius consectetur quibusdam
+                             ipsa
+                             numquam quia mollitia saepe odio deleniti, laudantium atque aut accusamus rerum veniam
+                             non amet
+                             reprehenderit quisquam, deserunt velit.
+                         </div>
+
+
+                         <div class="form-check pb-4"><input class="form-check-input" type="checkbox"
+                                 id="lorem"><label class="form-check-label small" for="lorem">Lorem ipsum dolor
+                                 sit amet consectetur</label></div>
+
+
+                         <div class="modal-footer">
+                             <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                         </div>
+                     </div>
+                 </div>
+             </div>
      </main>
      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
          integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous">

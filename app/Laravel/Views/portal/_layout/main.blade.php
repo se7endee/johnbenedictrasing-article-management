@@ -7,13 +7,13 @@
     @yield('page-styles')
 </head>
 
-<body class="
-{{-- container --}}
- min-vh-100 d-flex flex-column gap-4
-">
-    {{-- @include('portal._components.topbar') --}}
-
-    @yield('content')
+<body class="min-vh-100 d-flex flex-column gap-4">
+    @include('portal._components.topbar')
+    <div class="wrapper">
+        @include('portal._components.sidebar')
+        @include('portal._components.notifications')
+        @yield('content')
+    </div>
 
     @include('portal._components.scripts')
     @yield('page-scripts')

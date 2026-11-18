@@ -74,10 +74,10 @@ return [
             'model' => env('AUTH_MODEL', \App\Laravel\Models\User::class),
         ],
 
-        'admin' => [
+        'admins' => [
             'driver' => 'eloquent',
-            'model' => \Admin\Laravel\Models\Admin::class,
-        ]
+            'model' => \App\Laravel\Models\Admin::class,
+        ],
 
         // 'users' => [
         //     'driver' => 'database',

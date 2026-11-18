@@ -17,6 +17,8 @@ class User extends Authenticatable implements JWTSubject
 
     use Notifiable;
 
+    protected $softDelete = true;
+
     /**
      * The attributes that are mass assignable.
      *
