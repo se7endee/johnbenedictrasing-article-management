@@ -26,7 +26,6 @@
 ## Day 6
 - Learned: how basic laravel authentication works
 - Built: simple Log in and Register Page (fronte-end only) for Backoffice Portal task
-- Blocked: cant decide on how or what design should be use for dashboard
 - Tomorrow: back-end of simple auth, dashboard page
 
 ## Day 7
@@ -35,3 +34,9 @@
 - Blocked: has an error in public function authenticate() from laravel/controllers/portal
 - Tomorrow: fix error for public function authenticate()
 - Tomorrow: company's approach for Validation and Requests
+
+## Day 8
+- Learned: DIGIPEP's approach or standard for C.R.U.D. operations
+- Learned: DIGIPEP's approach for Validation and Requests
+- Built: fixed error for authentication
+- Built: AccountManagementController, Routes/Portal/AccountManagement, AdminAccountRequests
